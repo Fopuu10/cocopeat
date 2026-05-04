@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Cocopeat Co.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="header">
+  <nav class="nav">
+    <a href="index.html" class="logo"><span class="logo-leaf"></span> Cocopeat Co.</a>
+    <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+      <li><a href="cart.html" class="cart-btn">🛒 Cart <span class="cart-count" data-cart-count>0</span></a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="page-header">
+    <h1>Get in touch</h1>
+    <p>Questions about products, bulk orders, or just want to say hi? We'd love to hear from you.</p>
+  </section>
+
+  <section class="container">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h3>Reach us</h3>
+        <p>We typically reply within 4-6 hours during business days.</p>
+        <div class="contact-list">
+          <div class="contact-item">
+            <div class="icon">📍</div>
+            <div>
+              <strong>Visit us</strong>
+              <span>Plot 14, Coir Industrial Estate<br>Pollachi, Tamil Nadu 642001</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="icon">📞</div>
+            <div>
+              <strong>Call us</strong>
+              <span>+91 98765 43210<br>Mon-Sat, 9am-6pm IST</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="icon">✉️</div>
+            <div>
+              <strong>Email us</strong>
+              <span>hello@cocopeat.co<br>orders@cocopeat.co</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="icon">💬</div>
+            <div>
+              <strong>WhatsApp</strong>
+              <span>+91 98765 43210<br>Quick replies, always</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <form class="checkout-form" onsubmit="event.preventDefault(); this.reset(); toast('Thanks! We\'ll get back to you soon.');">
+        <div class="form-section">
+          <h3><span class="num">✉</span> Send us a message</h3>
+          <div class="form-grid">
+            <div class="form-field">
+              <label>Your name</label>
+              <input type="text" required placeholder="Vinay Kumar">
+            </div>
+            <div class="form-field">
+              <label>Email</label>
+              <input type="email" required placeholder="you@example.com">
+            </div>
+            <div class="form-field full">
+              <label>Subject</label>
+              <select required>
+                <option value="">Choose a subject</option>
+                <option>Product question</option>
+                <option>Bulk / wholesale order</option>
+                <option>Order status</option>
+                <option>Returns or refunds</option>
+                <option>Partnership</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-field full">
+              <label>Message</label>
+              <textarea required placeholder="Tell us how we can help..." rows="6"></textarea>
+            </div>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-green btn-block btn-lg">Send message →</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="section" style="background:var(--green-pale)">
+    <div class="container">
+      <div class="section-title">
+        <span class="eyebrow">FAQ</span>
+        <h2>Common questions</h2>
+      </div>
+      <div style="max-width:800px;margin:0 auto;display:flex;flex-direction:column;gap:16px">
+        <details style="background:white;padding:20px 24px;border-radius:12px;box-shadow:var(--shadow);cursor:pointer">
+          <summary style="font-weight:700;color:var(--green-deep)">How long does delivery take?</summary>
+          <p style="margin-top:10px;color:var(--text-soft)">Standard delivery takes 3-7 business days within India. Metros and tier-1 cities are usually faster (3-4 days). Remote pin codes may take 5-7 days.</p>
+        </details>
+        <details style="background:white;padding:20px 24px;border-radius:12px;box-shadow:var(--shadow);cursor:pointer">
+          <summary style="font-weight:700;color:var(--green-deep)">Do you offer bulk discounts?</summary>
+          <p style="margin-top:10px;color:var(--text-soft)">Yes! For orders above 10 units of any bulk product (50kg blocks, etc.), please email orders@cocopeat.co for a custom quote. We offer 10-20% off based on volume.</p>
+        </details>
+        <details style="background:white;padding:20px 24px;border-radius:12px;box-shadow:var(--shadow);cursor:pointer">
+          <summary style="font-weight:700;color:var(--green-deep)">Is your cocopeat washed and buffered?</summary>
+          <p style="margin-top:10px;color:var(--text-soft)">Yes, every batch is washed and buffered with calcium nitrate to displace sodium. Final EC is consistently below 0.5 mS/cm — safe for sensitive plants.</p>
+        </details>
+        <details style="background:white;padding:20px 24px;border-radius:12px;box-shadow:var(--shadow);cursor:pointer">
+          <summary style="font-weight:700;color:var(--green-deep)">Can I return or exchange a product?</summary>
+          <p style="margin-top:10px;color:var(--text-soft)">Absolutely. We offer 7-day no-questions-asked returns. Just email us and we'll arrange a free pickup. Refund processed within 3-5 days of receiving the return.</p>
+        </details>
+        <details style="background:white;padding:20px 24px;border-radius:12px;box-shadow:var(--shadow);cursor:pointer">
+          <summary style="font-weight:700;color:var(--green-deep)">How should I store cocopeat?</summary>
+          <p style="margin-top:10px;color:var(--text-soft)">Compressed blocks last indefinitely if kept dry. Once expanded, store in a covered container away from direct sun. Use within 6 months for best results.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="logo"><span class="logo-leaf"></span> Cocopeat Co.</a>
+      <p>Premium cocopeat, grow bags and gardening media — sustainably sourced and lovingly delivered.</p>
+    </div>
+    <div>
+      <h4>Shop</h4>
+      <ul>
+        <li><a href="products.html">All products</a></li>
+        <li><a href="products.html">Blocks & bricks</a></li>
+        <li><a href="products.html">Grow bags</a></li>
+        <li><a href="products.html">Bulk orders</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Company</h4>
+      <ul>
+        <li><a href="about.html">About us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Blog</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Help</h4>
+      <ul>
+        <li><a href="#">Shipping</a></li>
+        <li><a href="#">Returns</a></li>
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#">Track order</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Cocopeat Co. All rights reserved.</span>
+    <span>Made with 🌱 in India</span>
+  </div>
+</footer>
+
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
